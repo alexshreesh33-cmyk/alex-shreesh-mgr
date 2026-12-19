@@ -1,0 +1,6 @@
+{
+  "name": "Atelier 17",
+  "description": "iPhone 17 Pro Max theme customization studio with iOS icon packs, custom widgets, wallpapers, live preview, dark mode, and one-tap profile installation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
